@@ -1,3 +1,2 @@
-docling>=2.146.0
 pymupdf4llm>=2.1
 pypdf2>=3.0.1
